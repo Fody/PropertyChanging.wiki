@@ -18,7 +18,7 @@ The name of the event invoker method can be changed (from its default of `OnProp
 For example you could use
  
 	<Weavers>
-	  <PropertyChanged EventInvokerNames="RaisePropertyChanging"/>
+	  <PropertyChanging EventInvokerNames="RaisePropertyChanging"/>
 	</Weavers>
 
 So in all examples you can exchange `OnPropertyChanging` with whatever you have selected using `EventInvokerNames`.
