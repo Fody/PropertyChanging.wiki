@@ -7,5 +7,5 @@
 * [NotificationInterception](https://github.com/Fody/PropertyChanging/wiki/NotificationInterception)
 * [On_PropertyName_Changing](https://github.com/Fody/PropertyChanging/wiki/On_PropertyName_Changing)
 * [PropertyDependencies](https://github.com/Fody/PropertyChanging/wiki/PropertyDependencies)
-* [WeavingTaskOptions](https://github.com/Fody/PropertyChanging/wiki/WeavingTaskOptions)
+* [Options](https://github.com/Fody/PropertyChanging/wiki/Options)
 * [WeavingWithoutAddingAReference](https://github.com/Fody/PropertyChanging/wiki/WeavingWithoutAddingAReference)
