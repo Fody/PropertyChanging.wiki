@@ -1,4 +1,4 @@
-### .NET Framework & VB.NET
+#### Blank VB project on .NET Framework does not compile when PropertyChanging.Fody is added
 
 Using .NET Framework & VB.NET, you will most likely need to insert the following into your .vbproj file:
 
@@ -7,4 +7,4 @@ Using .NET Framework & VB.NET, you will most likely need to insert the following
 <Reference Include="System" />
 <Reference Include="Microsoft.VisualBasic" />
 ```
-See e.g. [#569](https://github.com/Fody/PropertyChanging/issues/569)
+See [#569](https://github.com/Fody/PropertyChanging/issues/569)
