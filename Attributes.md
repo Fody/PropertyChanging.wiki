@@ -27,6 +27,10 @@ For example
 	    public string FullName { get; set; }
 	}
 
+## DoNotCheckEqualityAttribute
+
+Used to skip equality check for a given property.
+
 ## DoNotNotifyAttribute
 
 Use this attribute to exclude a property or type from having notification injected.
