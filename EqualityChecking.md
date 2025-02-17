@@ -22,3 +22,5 @@ The method used for equality checking is based on the property Type. The evaluat
  * Check if the Type has a static `Equals` method with two parameters matching Type.
  * Check if the Type has and Equality Operator (==) with both parameters matching Type.
  * Use `Object.Equals(object, object)`.
+
+If you don't want to perform equality checking for a give property then add a `[DoNotCheckEquality]`.
